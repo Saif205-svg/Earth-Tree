@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth Tree</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- daisy UI + Tailwind -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+
+    <main class=" container mx-auto">
+        <h2 class="text-[#4ade80] text-center text-6xl font-bold">Chose Your Tree</h2>
+
+        <div class="grid grid-cols-12 gap-8">
+            <!-- categories -->
+            <div class="bg-white card card-body shadow-2xl rounded col-span-3">
+                <h2 class="font-bold text-2xl">Categories</h2>
+                <div class="space-y-3">
+                    <button class="btn  btn-success w-full" id="allTreesbtn">All Trees</button>
+                    <!-- categories container -->
+
+                    <div id="categiruesContainer" class="space-y-3">
+                        <!-- categories will be dynamically loaded here by js -->
+                    </div>
+                </div>
+            </div>
+            <!-- trees -->
+            <div class=" col-span-6 bg-white card card-body shadow-2xl">
+                <div id="tressContainer" class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <!-- append dynamically trees -->
+                    <!-- <div class="card bg-white shadow-sm">
+                        <figure>
+                            <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+                                alt="Shoes" />
+                        </figure>
+                        <div class="card-body">
+                            <h2 class="card-title">Card Title</h2>
+                            <p class="line-clamp-2">A card component has a figure, a body part, and inside body there are title and actions
+                                parts</p>
+                                <div class="badge badge-success text-white font-bold">Success</div>
+                            <div class="card-actions justify-between flex items-center">
+                                <h2 class="text-xl font-bold  text-[#4ade80]">$500</h2>
+                                <button class="btn rounded-xl bg-green-500">Buy Now</button>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+
+                <!-- loading spinner -->
+                <div id="loadingSpinner" class="hidden flex h-[60vh]  justify-center items-center">
+                    <span class="loading loading-spinner text-primary"></span>
+                </div>
+            </div>
+            <!-- cart -->
+            <div class="bg-white card card-body shadow-2xl col-span-3">Cart</div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
